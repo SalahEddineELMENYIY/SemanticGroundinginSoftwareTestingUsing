@@ -1,0 +1,18 @@
+# Jupyter checkpoints (contain old API keys — never commit)
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+~$*
+
+# Results spreadsheet — not for publication
+res.xlsx

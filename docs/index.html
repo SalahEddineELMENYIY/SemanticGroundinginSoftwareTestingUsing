@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic Grounding in Software Testing — JASTI'9</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#0B2A4A; --blue:#11528A; --blue2:#1C74C0; --amber:#E8821E; --teal:#0E8F8F; --ink:#16222E; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{
+    font-family:'Inter',system-ui,Segoe UI,Arial,sans-serif; color:var(--ink);
+    background:linear-gradient(160deg,#0B2A4A 0%,#11528A 60%,#0E8F8F 100%);
+    min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .card{
+    width:100%; max-width:460px; background:#fff; border-radius:22px; padding:30px 26px 26px;
+    box-shadow:0 24px 60px rgba(0,0,0,.28);
+  }
+  .tag{ display:inline-block; background:#FFF1E0; color:var(--amber); font-weight:700; font-size:13px;
+    letter-spacing:.5px; padding:5px 12px; border-radius:30px; }
+  .tag b{ color:#4F9D2A; } .tag i{ font-style:normal; color:#B02A2A; }
+  h1{ font-family:'Sora',sans-serif; font-weight:800; font-size:25px; line-height:1.18; color:var(--navy); margin:14px 0 4px; }
+  .sub{ font-family:'Sora',sans-serif; font-weight:600; font-size:15px; color:var(--blue2); margin-bottom:6px; }
+  .desc{ font-size:14px; color:#566; line-height:1.5; margin:10px 0 20px; }
+  a.btn{
+    display:flex; align-items:center; gap:14px; text-decoration:none; color:#fff;
+    border-radius:14px; padding:16px 18px; margin-bottom:13px; font-weight:600; font-size:16px;
+    transition:transform .08s ease, box-shadow .2s ease; box-shadow:0 6px 16px rgba(0,0,0,.12);
+  }
+  a.btn:active{ transform:scale(.985); }
+  a.btn .ic{ font-size:22px; width:30px; text-align:center; }
+  a.btn .meta{ margin-left:auto; opacity:.85; font-size:13px; font-weight:500; }
+  .b-paper{ background:linear-gradient(100deg,var(--amber),#d76f12); }
+  .b-code{ background:linear-gradient(100deg,var(--navy),var(--blue)); }
+  .b-mail{ background:linear-gradient(100deg,var(--teal),#0a6f6f); }
+  .authors{ font-size:12.5px; color:#788; line-height:1.5; margin-top:18px; border-top:1px solid #e7eef5; padding-top:14px; }
+  .authors b{ color:var(--navy); }
+  .venue{ font-size:12px; color:#9aa; margin-top:8px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="tag"><b>JASTI</b><i>'9</i> &nbsp;·&nbsp; June 12–13, 2026 · EST Salé</span>
+    <h1>Semantic Grounding in Software Testing</h1>
+    <div class="sub">Using MDE to Enhance LLM Prompt Engineering</div>
+    <div class="desc">Transforming source code into an ASTM model to build a 4-layer “Context Envelope” prompt — raising LLM unit-test compilability (91→95%) and coverage (95→97%).</div>
+
+    <a class="btn b-paper" href="https://drive.google.com/file/d/16ruLmUojm0lWVOer-odeLRubS8_qWA6h/view?usp=sharing" target="_blank" rel="noopener">
+      <span class="ic">📄</span> Read the paper <span class="meta">PDF ↗</span>
+    </a>
+    <a class="btn b-code" href="https://github.com/SalahEddineELMENYIY/SemanticGroundinginSoftwareTestingUsing" target="_blank" rel="noopener">
+      <span class="ic">💻</span> View the code <span class="meta">GitHub ↗</span>
+    </a>
+    <a class="btn b-mail" href="mailto:elmenyiysalaheddine@gmail.com">
+      <span class="ic">✉️</span> Email the author <span class="meta">Contact ↗</span>
+    </a>
+
+    <div class="authors">
+      <b>Salah-Eddine Elmenyiy</b>, Abdelali Elmounadi, Mohammed Salihoun, Naoual Berbiche
+      <div class="venue">LASTIMI Lab · EST Salé · Mohammed V University in Rabat</div>
+    </div>
+  </div>
+</body>
+</html>
