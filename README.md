@@ -1,7 +1,7 @@
 # Semantic Grounding in Software Testing
 ### Using Model-Driven Engineering (MDE) to Enhance LLM Prompt Engineering
 
-Companion repository for the paper **“Semantic Grounding in Software Testing: Using MDE to Enhance LLM Prompt Engineering,”** presented at **JASTI'9**, *9ᵉ Journée d'Analyse des Systèmes et de Traitement de l'Information*, EST Salé, Mohammed V University in Rabat, **June 12–13, 2026**.
+Companion repository for the paper **“Semantic Grounding in Software Testing: Using MDE to Enhance LLM Prompt Engineering,”** presented at **JASTI'9**, *9ᵉ Journée d'Analyse des Systèmes et de Traitement de l'Information*, EST Salé, Mohammed V University in Rabat, **June 12, 2026**.
 
 ## 🔗 Links
 - 📄 **Paper (PDF):** https://drive.google.com/file/d/16ruLmUojm0lWVOer-odeLRubS8_qWA6h/view?usp=sharing
